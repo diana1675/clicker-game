@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тапалка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header-container">
+            <img src="jelly-paw.png" alt="лапочка" class="header-icon">
+        </div>
+        <div class="score-display">
+            Очки: <span id="score">0</span>
+        </div>
+        <div id="tapButton" class="game-button tap-button" data-price="0">
+            <img src="лапочка.gif" alt="">
+            <span>Нажми на меня!</span>
+        </div>
+        <div class="upgrades-sections">
+            <h2>Улучшения:</h2>
+            <div id="upgradeButton" class="game-button upgrade-button" data-price="10">
+                <span>Купить +1 очко за тап (Стоимость: <span class="price">10</span>)</span>
+                <span class="lock">🔒</span>
+            </div>
+            <div id="passiveUpgradeButton" class="game-button passive-upgrade-button" data-price="50">
+                <span>Купить +1 очко в минуту (Стоимость: <span class="price">50</span>)</span>
+                <span class="lock">🔒</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
